@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voltex | Lookup</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <a href="../index.html">
+            <div class="logo">VOLTEX</div>
+        </a>
+        <ul class="nav-links">
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="../reham/index.html">Shop</a></li>
+            <li><a href="lookup.html" class="active">Lookup</a></li>
+        </ul>
+        <div class="nav-icons">
+            <i class="fa-solid fa-heart"></i>
+            <a href="../reham/cart.html"><i class="fa-solid fa-cart-shopping"></i></a>
+        </div>
+    </nav>
+
+    <div class="tabs-container">
+        <button class="tab-btn active" onclick="openStyle(event, 'classic')">CLASSIC</button>
+        <button class="tab-btn" onclick="openStyle(event, 'casual')">CASUAL</button>
+        <button class="tab-btn" onclick="openStyle(event, 'sporty')">SPORTY</button>
+        <button class="tab-btn" onclick="openStyle(event, 'streetwear')">STREETWEAR</button>
+    </div>
+
+    <main id="lookup-content">
+
+        <section id="classic" class="style-section active">
+
+            <div class="outfit-row main-outfit">
+                <div class="outfit-text">
+                    <h1 class="outfit-title">The Timeless Navy & Cream Minimalist</h1>
+                    <p class="outfit-description">
+                        This outfit defines the Quiet Luxury aesthetic through a clean, high-contrast palette. It
+                        features a cream ribbed knit polo paired with tailored navy trousers, creating a sharp and
+                        refined silhouette. The look is completed with minimalist accessories like a black leather watch
+                        and dark frames, making it an ideal choice for a polished, modern-classic vibe.
+                    </p>
+                    <a href="../reham/index.html"><button class="shop-now">Shop Now</button></a>
+                </div>
+                <div class="outfit-image">
+                    <img src="https://i.pinimg.com/736x/83/79/c2/8379c278f3ad78fa1d6731b301f871f2.jpg"
+                        alt="Classic Timeless Outfit">
+                </div>
+            </div>
+
+            <div class="outfit-row reverse">
+                <div class="outfit-image">
+                    <img src="https://i1-e.pinimg.com/736x/89/df/fa/89dffa07ff561f67ef87d6888a924f80.jpg"
+                        alt="Urban Executive Outfit">
+                </div>
+                <div class="outfit-text">
+                    <h2 class="outfit-title">Smart-Casual Pleats</h2>
+                    <p class="outfit-description">
+                        This look features a sophisticated contrast, pairing a sleek, open-collar black shirt with
+                        high-waisted beige pleated trousers. A black belt and polished derbies add tailored refinement,
+                        while layered necklaces and a beaded bracelet provide a touch of personal flair. It's an
+                        effortlessly sharp choice for upscale settings.
+                    </p>
+                </div>
+            </div>
+
+            <div class="outfit-row">
+                <div class="outfit-text">
+                    <h2 class="outfit-title">Urban Workwear Layers</h2>
+                    <p class="outfit-description">
+                        This outfit features a Carhartt-style canvas jacket in a classic tobacco brown (tan) shade,
+                        layered over a minimalist cream hoodie. The upper layers are paired with light-wash baggy denim
+                        jeans that have a relaxed, straight-leg fit. The look is completed with clean white sneakers,
+                        creating a balanced, modern streetwear aesthetic that blends durability with comfort.
+                    </p>
+                </div>
+                <div class="outfit-image">
+                    <img src="https://i.pinimg.com/736x/39/d2/44/39d244b3097528aa3f5e91f22d81b972.jpg"
+                        alt="Midnight Formal Outfit">
+                </div>
+            </div>
+
+        </section>
+        <section id="casual" class="style-section">
+            <div class="outfit-row main-outfit">
+                <div class="outfit-text">
+                    <h1 class="outfit-title">Essential Urban Layering</h1>
+                    <p class="outfit-description">
+                        "Stay effortlessly stylish with this classic layered look. Featuring a neutral-toned plaid
+                        flannel paired with a crisp white tee for a clean aesthetic. The wide-leg washed black jeans add
+                        a modern, relaxed silhouette, perfectly complemented by minimalist white sneakers."
+                        <a href="../reham/index.html"><button class="shop-now">Shop Now</button></a>
+                </div>
+                <div class="outfit-image">
+                    <img src="https://i.pinimg.com/736x/b4/85/d3/b485d33fd748a287d0ea6eac6e00d833.jpg"
+                        alt="Modern Casual Outfit">
+                </div>
+            </div>
+
+            <div class="outfit-row reverse">
+                <div class="outfit-image">
+                    <img src="https://i1-e.pinimg.com/736x/90/38/d5/9038d54c63253a6d5575e33cd7aab25b.jpg"
+                        alt="Denim Heritage">
+                </div>
+                <div class="outfit-text">
+                    <h2 class="outfit-title">Charcoal & Denim: The Ultimate Fit</h2>
+                    <p class="outfit-description">
+                        "Embrace the ultimate streetwear vibe with this oversized charcoal graphic tee and baggy washed
+                        denim combo. This look features a perfect vintage-washed texture for a rugged yet clean
+                        aesthetic. Accented with gold jewelry, bold sunglasses, and classic high-top sneakers, it’s the
+                        go-to outfit for a relaxed, confident, and high-end urban style."
+                    </p>
+                </div>
+            </div>
+        </section>
+        <section id="sporty" class="style-section">
+            <div class="outfit-row main-outfit">
+                <div class="outfit-text">
+                    <h1 class="outfit-title">Retro Athleisure Vibe</h1>
+                    <p class="outfit-description">
+                        "Step into a timeless look with this classic monochrome tracksuit. Featuring the iconic
+                        three-stripe design, this outfit combines a sleek zip-up track jacket with matching straight-leg
+                        pants for a cohesive, sporty silhouette. Paired with crisp white sneakers, it’s the perfect
+                        blend of heritage athletic style and modern everyday comfort."
+                    </p>
+                    <a href="../reham/index.html"><button class="shop-now">Shop Now</button></a>
+                </div>
+                <div class="outfit-image">
+                    <img src="https://i1-e.pinimg.com/1200x/63/fd/47/63fd47877f1c57dce4d40a8ad076ca28.jpg"
+                        alt="Performance Tracksuit">
+                </div>
+            </div>
+            <div class="outfit-row reverse">
+                <div class="outfit-image">
+                    <img src="https://i.pinimg.com/736x/8c/40/d7/8c40d78db4c85ce92a8b14f073bfa589.jpg"
+                        alt="Urban Executive Outfit">
+                </div>
+                <div class="outfit-text">
+                    <h2 class="outfit-title">Nostalgia in Every Stripe</h2>
+                    <p class="outfit-description">
+                        "Rock the perfect Bloke Core look with this iconic vintage AC Milan jersey. The bold red and
+                        black stripes create a striking contrast against the baggy black denim shorts, giving off a
+                        relaxed, retro urban vibe. Completed with chunky white sneakers and high socks, this outfit is
+                        the ideal fusion of classic football culture and modern streetwear."
+                    </p>
+                </div>
+            </div>
+
+            <div class="outfit-row">
+                <div class="outfit-text">
+                    <h2 class="outfit-title">The Court-Ready Performance Fit</h2>
+                    <p class="outfit-description">
+                        "Dominate the court in this high-performance basketball outfit. Featuring a sleek black zip-up
+                        hoodie layered over supportive black compression leggings and styled with functional grey
+                        athletic shorts. The clean white technical training shoes provide stability, while the
+                        orange-accented sport watch adds a tactical touch. This layered look perfectly balances modern
+                        athletic style with peak functionality for any training session."
+                    </p>
+                </div>
+                <div class="outfit-image">
+                    <img src="https://i1-e.pinimg.com/1200x/f6/6b/a5/f66ba5bf8e7fb622b32dcb6685c8c64c.jpg"
+                        alt="Midnight Formal Outfit">
+                </div>
+            </div>
+        </section>
+        <section id="streetwear" class="style-section">
+            <div class="outfit-row main-outfit">
+                <div class="outfit-text">
+                    <h1 class="outfit-title">The Minimalist Grey Co-ord Fit</h1>
+                    <p class="outfit-description">
+                        "Master the art of effortless urban style with this oversized grey marl tracksuit. The full
+                        zip-up hoodie, worn over a basic white tee, features a distinct boxy fit that perfectly matches
+                        the wide-leg sweatpants. Elevated with a pearl necklace, a brown leather crossbody bag, and
+                        classic white sneakers, this monochrome look is the epitome of modern, comfortable luxury."
+                    </p>
+                    <a href="../reham/index.html"><button class="shop-now">Shop Now</button></a>
+                </div>
+                <div class="outfit-image">
+                    <img src="https://i1-e.pinimg.com/1200x/9e/14/4d/9e144dec0550755dbfd2aab1857b6e2c.jpg"
+                        alt="Urban Streetwear">
+                </div>
+            </div>
+            <div class="outfit-row reverse">
+                <div class="outfit-image">
+                    <img src="https://i.pinimg.com/736x/8d/fd/eb/8dfdeb63ab070531d0b941348e5e508b.jpg"
+                        alt="Urban Executive Outfit">
+                </div>
+                <div class="outfit-text">
+                    <h2 class="outfit-title">Modern Oversized Monochrome Look</h2>
+                    <p class="outfit-description">
+                        "Redefine street style with this rugged utilitarian layered outfit. The base features a
+                        distinctive double-layered tee, combining a black short-sleeve over a white long-sleeve, both in
+                        a comfortable oversized fit. This is paired with wide-leg dark grey cargo pants that boast
+                        functional multiple pockets, a D-ring belt, and tactical strap details. Completed with chunky
+                        grey and white technical sneakers and a minimalist pendant necklace, this look is the ultimate
+                        statement in modern technical streetwear."
+                    </p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

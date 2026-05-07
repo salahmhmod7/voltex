@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout - VORTEX</title>
+    <link rel="stylesheet" href="checkout.css">
+</head>
+<body>
+    <div class="checkout-container">
+        <form id="payment-form">
+            <div class="section">
+                <h2>Customer Information</h2>
+                <input type="text" placeholder="Full Name" required>
+                <input type="email" placeholder="Email Address" required>
+            </div>
+
+            <div class="section">
+                <h2>Card Details</h2>
+                <input type="text" placeholder="Card Holder Name">
+                <input type="text" placeholder="Card Number">
+                <div class="row">
+                    <input type="text" placeholder="MM/YY">
+                    <input type="text" placeholder="CVV">
+                </div>
+            </div>
+
+            <div class="section order-summary">
+                <h2>Order Summary</h2>
+                <!-- المكان ده بقى فاضي خالص عشان جافا سكريبت يحط حاجتك إنتِ -->
+                <div id="checkout-items-list"></div>
+                <hr>
+                <h3>Total: $<span id="checkout-total">0</span></h3>
+            </div>
+
+            <button type="submit">Confirm Payment</button>
+        </form>
+    </div>
+
+    <!-- تأكدي إن السطر ده مكتوب checkout.js مش script.js -->
+    <script src="checkout.js"></script>
+</body>
+</html>

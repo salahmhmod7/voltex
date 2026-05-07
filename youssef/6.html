@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Product View</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="container">
+    <header class="navbar">
+      <div class="logo">VOlTEX</div>
+
+      <nav class="nav-links" aria-label="Main Navigation">
+        <a href="../index.html">HOME</a>
+        <a href="../reham/index.html">SHOP</a>
+        <a href="../mamdouh/lookup.html">LOOKUP</a>
+      </nav>
+
+      <div class="icons" role="toolbar" aria-label="Actions">
+         <a href="../radwan/wishlist.html"><button  class="icon-btn" id="wishlistBtn" aria-label="Wishlist">♥</button></a>
+        <a id="cartBtn" class="icon-btn" href="../reham/cart.html" aria-label="Cart">🛒</a>
+
+      </div>
+    </header>
+
+    <main>
+  <section class="product-page-container">
+
+    <div class="product-visual">
+      <img src="https://i.pinimg.com/736x/84/99/90/8499905067b2193312d830901133cff1.jpg" alt="Layered Knitwear with Collared Shirt">
+    </div>
+
+    <div class="product-info">
+      <h1 class="product-title">Layered Knitwear with Collared Shirt</h1>
+      
+      <div class="average-rating">
+        <span>★★★★★</span>
+        <span>(4.8/5 - 12 Reviews)</span>
+      </div>
+
+      <p class="product-price">$79.00</p>
+      
+      <div class="product-description">
+        <h3>Product Details</h3>
+        <p>A sophisticated pre-styled combination featuring a premium wool-blend knit sweater layered over a crisp, cotton-blend collared shirt. Perfect for achieving a smart-casual look with zero effort.</p>
+      </div>
+
+      <div class="purchase-controls">
+        <div class="quantity-wrapper">
+          <label for="quantity">Quantity</label>
+          <input type="number" id="quantity" value="1" min="1">
+        </div>
+        
+        <button type="button" class="add-to-cart-btn">ADD TO CART</button>
+        
+<button type="button" class="wishlist-btn" 
+        data-id="6" 
+        data-name="Layered Knitwear" 
+        data-price="65.00" 
+        data-image="https://i.pinimg.com/736x/84/99/90/8499905067b2193312d830901133cff1.jpg">
+    ♡
+</button>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="reviews-section">
+    <div class="comments-list">
+      <h3>Customer Reviews</h3>
+      <article class="comment">
+        <strong>Omar K.</strong>
+        <p>"Excellent quality. It fits perfectly and saves me so much time in the morning."</p>
+        <span>Rating: ★★★★★</span>
+      </article>
+    </div>
+
+    <div class="user-submission">
+      <h3>Leave a Review</h3>
+      <form>
+        <label for="user-rating">Your Rating:</label>
+        <select id="user-rating">
+          <option value="5">5 Stars</option>
+          <option value="4">4 Stars</option>
+          <option value="3">3 Stars</option>
+          <option value="2">2 Stars</option>
+          <option value="1">1 Star</option>
+        </select>
+
+        <label for="user-comment">Your Comment:</label>
+        <textarea id="user-comment" rows="4" placeholder="How do you like this layered look?"></textarea>
+
+        <button type="submit">Submit Review</button>
+      </form>
+    </div>
+  </section>
+</main> 
+
+    <footer class="footer">VORTEX • ALL RIGHTS RESERVED</footer>
+
+    <script src="script.js"></script>
+
+  </body>
+</html>

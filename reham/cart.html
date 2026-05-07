@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Cart - VOLTEX</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">VOLTEX</div>
+        <nav class="nav-links">
+            <a href="index.html" style="text-decoration: none; color: white;">BACK TO SHOP</a>
+        </nav>
+    </header>
+
+    <main class="container" style="padding: 40px 5%;">
+        <h1 style="text-align: center; color: #000B26; font-family: sans-serif;">YOUR SHOPPING CART</h1>
+        
+        <!-- المكان اللي بيظهر فيه المنتجات -->
+        <div id="cart-list" style="max-width: 600px; margin: 20px auto; background: white; padding: 20px; border-radius: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); min-height: 100px;">
+            <!-- المنتجات هتظهر هنا أوتوماتيك -->
+        </div>
+
+        <div style="text-align: center; margin-top: 20px;">
+            <h2 style="color: #402924; font-family: sans-serif;">TOTAL: $<span id="cart-total">0</span></h2>
+            
+            <!-- زرار مسح السلة -->
+            <button onclick="clearCart()" style="background: #ff4d4d; color: white; border: none; padding: 12px 25px; border-radius: 8px; cursor: pointer; font-weight: bold; margin-top: 10px;">EMPTY CART</button>
+            
+            <!-- زرار الـ Checkout المتصلح -->
+            <button onclick="goToCheckout()" style="background: #000B26; color: white; border: none; padding: 12px 25px; border-radius: 8px; cursor: pointer; font-weight: bold; margin-top: 10px; margin-left: 10px;">CHECKOUT</button>
+        </div>
+    </main>
+
+    <script>
+        // 1. دالة عرض المنتجات من الـ LocalStorage
+        function loadCart() {
+            let cart = JSON.parse(localStorage.getItem('vortex_cart')) || [];
+            let listContainer = document.getElementById('cart-list');
+            let totalElement = document.getElementById('cart-total');
+            let total = 0;
+
+            if (cart.length === 0) {
+                listContainer.innerHTML = "<p style='text-align:center; color:gray; padding: 20px;'>Your cart is empty.</p>";
+                totalElement.innerHTML = "0";
+                return;
+            }
+
+            listContainer.innerHTML = cart.map(item => {
+                total += Number(item.price);
+                return `
+                    <div style="display: flex; justify-content: space-between; border-bottom: 1px solid #eee; padding: 15px 0;">
+                        <span style="font-weight: bold; color: #333;">${item.name}</span>
+                        <span style="color: #402924; font-weight: bold;">$${item.price}</span>
+                    </div>
+                `;
+            }).join('');
+
+            totalElement.innerHTML = total;
+        }
+
+        // 2. دالة مسح السلة
+        function clearCart() {
+            if (confirm("Are you sure you want to clear your cart?")) {
+                localStorage.removeItem('vortex_cart');
+                loadCart();
+            }
+        }
+
+        // 3. دالة الـ Checkout (اللي كانت ناقصة في الكود بتاعك)
+        function goToCheckout() {
+            let cart = JSON.parse(localStorage.getItem('vortex_cart')) || [];
+            if (cart.length === 0) {
+                alert("Your cart is empty! Add some products first.");
+            } else {
+                // هينقلك لملف checkout.html (تأكدي من اسم الملف عندك)
+                window.location.href = "checkout.html";
+            }
+        }
+
+        // تشغيل العرض أول ما تفتحي الصفحة
+        window.onload = loadCart;
+    </script>
+</body>
+</html>

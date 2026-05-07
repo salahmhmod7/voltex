@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Product View</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="container">
+    <header class="navbar">
+      <div class="logo">VOlTEX</div>
+
+      <nav class="nav-links" aria-label="Main Navigation">
+        <a href="../index.html">HOME</a>
+        <a href="../reham/index.html">SHOP</a>
+        <a href="../mamdouh/lookup.html">LOOKUP</a>
+      </nav>
+
+      <div class="icons" role="toolbar" aria-label="Actions">
+        <a href="../radwan/wishlist.html"><button  class="icon-btn" id="wishlistBtn" aria-label="Wishlist">♥</button></a>
+        <a id="cartBtn" class="icon-btn" href="../reham/cart.html" aria-label="Cart">🛒</a>
+
+      </div>
+    </header>
+
+       <main>
+  <section class="product-page-container">
+
+    <div class="product-visual">
+      <img src="https://i1-e.pinimg.com/1200x/43/7d/8c/437d8c87cb95e30feafaca87d056519e.jpg" alt="Wool Blend Overshirt">
+    </div>
+
+    <div class="product-info">
+      <h1 class="product-title">Wool Blend Overshirt</h1>
+      
+      <div class="average-rating">
+        <span>★★★★★</span>
+        <span>(5/5 - 8 Reviews)</span>
+      </div>
+
+      <p class="product-price">$59.00</p>
+      
+      <div class="product-description">
+        <h3>Product Details</h3>
+        <p>A versatile wool blend overshirt designed for durability and warmth. Features a classic fit with functional pockets.</p>
+      </div>
+
+      <div class="purchase-controls">
+      <div class="quantity-wrapper">
+        <label for="quantity">Quantity</label>
+        <input type="number" id="quantity" value="1" min="1">
+    </div>
+  
+       <button type="button" class="add-to-cart-btn">ADD TO CART</button>
+<button type="button" class="wishlist-btn" 
+        data-id="2" 
+        data-name="Wool Blend Overshirt" 
+        data-price="59.00" 
+        data-image="https://i1-e.pinimg.com/1200x/43/7d/8c/437d8c87cb95e30feafaca87d056519e.jpg">
+    ♡
+</button>
+     </div>
+
+    </div>
+  </section>
+
+  <section class="reviews-section">
+    <div class="comments-list">
+      <h3>Customer Reviews</h3>
+      <article class="comment">
+        <strong>Mark T.</strong>
+        <p>"Great quality fabric. It's my favorite layer for winter."</p>
+        <span>Rating: ★★★★★</span>
+      </article>
+    </div>
+
+    <div class="user-submission">
+      <h3>Leave a Review</h3>
+      <form>
+        <label for="user-rating">Your Rating:</label>
+        <select id="user-rating">
+          <option value="5">5 Stars</option>
+          <option value="4">4 Stars</option>
+          <option value="3">3 Stars</option>
+          <option value="2">2 Stars</option>
+          <option value="1">1 Star</option>
+        </select>
+
+        <label for="user-comment">Your Comment:</label>
+        <textarea id="user-comment" rows="4" placeholder="What did you think of the overshirt?"></textarea>
+
+        <button type="submit">Submit Review</button>
+      </form>
+    </div>
+  </section>
+</main> 
+
+    <footer class="footer">VORTEX • ALL RIGHTS RESERVED</footer>
+
+    <script src="script.js"></script>
+
+  </body>
+</html>
